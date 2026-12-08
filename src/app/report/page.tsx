@@ -29,6 +29,7 @@ function buildFallbackReport(): AuditReport {
     rules,
     conversations: DEMO_CONVERSATIONS,
     findings,
+    generatedAt: "2026-12-06T18:10:12.000Z",
   });
 }
 
